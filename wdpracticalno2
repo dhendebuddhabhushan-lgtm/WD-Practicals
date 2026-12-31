@@ -1,0 +1,88 @@
+<DOCTYPE! html>
+<html>
+    <head>
+    <title> Bhushan </title>
+    </head>
+    <br>
+        <h1> Parikrama college of engineering </h1>
+        
+        <img src="C:\Users\jyoti\Downloads\about-parikrama-1.png" alt="image"height="250" width="400">
+     <br><a href="https://parikramaengineering.com/placement">click here</a></br>
+     <br><h2><b> <u>College information:-</u></b></h2>  </br>
+     <p>"<b>Parikrama Faculty of Engineering</b> (commonly known as Parikrama College of Engineering) is an engineering college in Kashti (Shrigonda), Ahilyanagar (Ahmednagar) district, Maharashtra, run under<b> Hon. Shri. Babanrao Pachpute Vichardhara Trust's Parikrama Group of Institutions.</b>
+         Established in 2009, it is affiliated with Savitribai Phule Pune University and approved by AICTE and DTE Maharashtra (DTE/Institute Code: 5303 / 05303)."</p>
+     <br><table BORDER="1"></br>
+        <tr>
+            <th> Roll no</th>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+        <tr> 
+            <td>28</td>
+            <td>Bhushan Dhende</td>
+            <td>
+                <table BORDER="1">
+                    <tr>
+                        <th>WD</th>
+                        <th>DBMS</th>
+                        <th>COM</th>
+                        <th>IOT</th>
+                        <th>DM</th>
+                        </tr>
+                        <tr>
+                            <td>89</td>
+                            <td>78</td>
+                            <td>80</td>
+                            <td>82</td>
+                            <td>85</td>
+                        </tr>
+                    </tr>
+                </table>
+            
+        </tr>
+        <tr>
+            <td>31</td>
+            <td>Shreyash Chavan</td>
+            <td><table BORDER="1">
+                    <tr>
+                        <th>WD</th>
+                        <th>DBMS</th>
+                        <th>COM</th>
+                        <th>IOT</th>
+                        <th>DM</th>
+                        </tr>
+                        <tr>
+                            <td>78</td>
+                            <td>71</td>
+                            <td>90</td>
+                            <td>86</td>
+                            <td>89</td>
+                        </tr>
+                    </tr>
+                </table>
+        </tr>
+        <tr>
+            <td>35</td>
+            <td>Pranav Thorat</td>
+            <td><table BORDER="1">
+                    <tr>
+                        <th>WD</th>
+                        <th>DBMS</th>
+                        <th>COM</th>
+                        <th>IOT</th>
+                        <th>DM</th>
+                        </tr>
+                        <tr>
+                            <td>90</td>
+                            <td>79</td>
+                            <td>89</td>
+                            <td>87</td>
+                            <td>85</td>
+                        </tr>
+                    </tr>
+                </table>
+        </tr>
+     </table>
+
+    </body>
+</html>
